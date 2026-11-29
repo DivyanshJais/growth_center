@@ -1,0 +1,4 @@
+growth.db
+.venv/
+__pycache__/
+.streamlit/secrets.toml
